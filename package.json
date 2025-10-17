@@ -1,0 +1,26 @@
+{
+  "name": "template-mongodb-nodejs-react-tailwind",
+  "version": "1.0.0",
+  "description": "Full-stack template with passwordless authentication",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "format": "cd backend && npm run format && cd ../frontend && npm run format"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "template",
+    "mongodb",
+    "nodejs",
+    "react",
+    "tailwind",
+    "passwordless",
+    "authentication"
+  ],
+  "author": "",
+  "license": "ISC"
+}
